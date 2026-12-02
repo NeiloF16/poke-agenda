@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-02",
   "source": "https://www.pokebip.com/news.rss",
   "note": "Ces titres de Pokébip sont des annonces, pas des distributions réputées actives. Les dates de réception sont validées séparément.",
   "items": [
@@ -95,14 +95,6 @@
       "title": "Pokémon Champions x Pokémon GO : Obtenez la tenue du Professeur Willow !",
       "url": "https://www.pokebip.com/news/7663/pokemon-champions-x-pokemon-go-obtenez-la-tenue-du-professeur-willow",
       "date": "2026-11-26",
-      "games": [
-        23
-      ]
-    },
-    {
-      "title": "Pokémon GO : Saison Destinations de rêve",
-      "url": "https://www.pokebip.com/news/7656/pokemon-go-saison-destinations-de-reve",
-      "date": "2026-11-24",
       "games": [
         23
       ]
