@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-06",
   "source": "https://www.pokebip.com/news.rss",
   "note": "Ces titres de Pokébip sont des annonces, pas des distributions réputées actives. Les dates de réception sont validées séparément.",
   "items": [
@@ -39,22 +39,6 @@
       "title": "Pokémon GO : Journée Éclosion de Korillon !",
       "url": "https://www.pokebip.com/news/7648/pokemon-go-journee-eclosion-de-korillon",
       "date": "2026-12-04",
-      "games": [
-        23
-      ]
-    },
-    {
-      "title": "Pokémon GO : Journée de Raids des clones !",
-      "url": "https://www.pokebip.com/news/7649/pokemon-go-journee-de-raids-des-clones",
-      "date": "2026-11-30",
-      "games": [
-        23
-      ]
-    },
-    {
-      "title": "Pokémon GO : Paradis tropical !",
-      "url": "https://www.pokebip.com/news/7661/pokemon-go-paradis-tropical",
-      "date": "2026-11-27",
       "games": [
         23
       ]
