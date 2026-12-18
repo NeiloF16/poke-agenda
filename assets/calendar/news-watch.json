@@ -1,20 +1,12 @@
 {
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-18",
   "source": "https://www.pokebip.com/news.rss",
   "note": "Ces titres de Pokébip sont des annonces, pas des distributions réputées actives. Les dates de réception sont validées séparément.",
   "items": [
     {
-      "title": "Pokémon GO : Marathon hivernal : On s'échauffe !",
-      "url": "https://www.pokebip.com/news/7690/pokemon-go-marathon-hivernal-on-sechauffe",
-      "date": "2026-12-15",
-      "games": [
-        23
-      ]
-    },
-    {
-      "title": "Pokémon GO : Programme du mois de janvier !",
-      "url": "https://www.pokebip.com/news/7688/pokemon-go-programme-du-mois-de-janvier",
-      "date": "2026-12-14",
+      "title": "Pokémon GO : Journée de Raids : Méga-Momartik !",
+      "url": "https://www.pokebip.com/news/7693/pokemon-go-journee-de-raids-mega-momartik",
+      "date": "2026-12-17",
       "games": [
         23
       ]
@@ -25,6 +17,22 @@
       "date": "2026-12-10",
       "games": [
         22
+      ]
+    },
+    {
+      "title": "Pokémon GO : Marathon hivernal : On s'échauffe !",
+      "url": "https://www.pokebip.com/news/7690/pokemon-go-marathon-hivernal-on-sechauffe",
+      "date": "2026-12-17",
+      "games": [
+        23
+      ]
+    },
+    {
+      "title": "Pokémon GO : Programme du mois de janvier !",
+      "url": "https://www.pokebip.com/news/7688/pokemon-go-programme-du-mois-de-janvier",
+      "date": "2026-12-17",
+      "games": [
+        23
       ]
     },
     {
