@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "source": "https://www.pokebip.com/news.rss",
   "note": "Ces titres de Pokébip sont des annonces, pas des distributions réputées actives. Les dates de réception sont validées séparément.",
   "items": [
     {
-      "title": "Pokémon GO : Journée de Raids : Méga-Momartik !",
-      "url": "https://www.pokebip.com/news/7693/pokemon-go-journee-de-raids-mega-momartik",
-      "date": "2026-12-17",
+      "title": "Pokémon GO : À la pêche !",
+      "url": "https://www.pokebip.com/news/7696/pokemon-go-a-la-peche",
+      "date": "2026-12-18",
       "games": [
         23
       ]
@@ -17,6 +17,28 @@
       "date": "2026-12-10",
       "games": [
         22
+      ]
+    },
+    {
+      "title": "Pokémon Pokopia : Distributions de meubles, objets et matériaux !",
+      "url": "https://www.pokebip.com/news/7695/pokemon-pokopia-distributions-de-meubles-objets-et-materiaux",
+      "date": "2026-12-18",
+      "games": []
+    },
+    {
+      "title": "Pokémon GO : Journée de Raids : Méga-Momartik !",
+      "url": "https://www.pokebip.com/news/7693/pokemon-go-journee-de-raids-mega-momartik",
+      "date": "2026-12-18",
+      "games": [
+        23
+      ]
+    },
+    {
+      "title": "Pokémon GO : Passe GO de janvier 2027 !",
+      "url": "https://www.pokebip.com/news/7694/pokemon-go-passe-go-de-janvier-2027",
+      "date": "2026-12-18",
+      "games": [
+        23
       ]
     },
     {
@@ -53,22 +75,6 @@
       "title": "Pokémon GO : Nouvel An 2027 !",
       "url": "https://www.pokebip.com/news/7682/pokemon-go-nouvel-an-2027",
       "date": "2026-12-08",
-      "games": [
-        23
-      ]
-    },
-    {
-      "title": "Pokémon GO : Fêtes d'hiver 2026 !",
-      "url": "https://www.pokebip.com/news/7679/pokemon-go-fetes-dhiver-2026",
-      "date": "2026-12-04",
-      "games": [
-        23
-      ]
-    },
-    {
-      "title": "Pokémon GO : Journée Éclosion de Korillon !",
-      "url": "https://www.pokebip.com/news/7648/pokemon-go-journee-eclosion-de-korillon",
-      "date": "2026-12-04",
       "games": [
         23
       ]
