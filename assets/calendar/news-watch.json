@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-20",
   "source": "https://www.pokebip.com/news.rss",
   "note": "Ces titres de Pokébip sont des annonces, pas des distributions réputées actives. Les dates de réception sont validées séparément.",
   "items": [
-    {
-      "title": "Pokémon GO : À la pêche !",
-      "url": "https://www.pokebip.com/news/7696/pokemon-go-a-la-peche",
-      "date": "2026-12-18",
-      "games": [
-        23
-      ]
-    },
     {
       "title": "Distributions d'Yveltal shiny sur Légendes Pokémon : Z-A et de meubles sur Pokémon Pokopia !",
       "url": "https://www.pokebip.com/news/7637/distributions-dyveltal-shiny-sur-legendes-pokemon-z-a-et-de-meubles-sur-pokemon-pokopia",
       "date": "2026-12-10",
       "games": [
         22
+      ]
+    },
+    {
+      "title": "Pokémon GO : À la pêche !",
+      "url": "https://www.pokebip.com/news/7696/pokemon-go-a-la-peche",
+      "date": "2026-12-19",
+      "games": [
+        23
       ]
     },
     {
