@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "source": "https://www.pokebip.com/news.rss",
   "note": "Ces titres de Pokébip sont des annonces, pas des distributions réputées actives. Les dates de réception sont validées séparément.",
   "items": [
     {
-      "title": "Distributions d'Yveltal shiny sur Légendes Pokémon : Z-A et de meubles sur Pokémon Pokopia !",
-      "url": "https://www.pokebip.com/news/7637/distributions-dyveltal-shiny-sur-legendes-pokemon-z-a-et-de-meubles-sur-pokemon-pokopia",
-      "date": "2026-12-10",
+      "title": "Pokémon GO : Vémini chromatique !",
+      "url": "https://www.pokebip.com/news/7699/pokemon-go-vemini-chromatique",
+      "date": "2026-12-23",
       "games": [
-        22
+        23
       ]
     },
     {
       "title": "Circuit Pokémon GO : Alola détaillé !",
       "url": "https://www.pokebip.com/news/7698/circuit-pokemon-go-alola-detaille",
-      "date": "2026-12-20",
+      "date": "2026-12-23",
       "games": [
         23
       ]
@@ -69,6 +69,14 @@
       "title": "Légendes Pokémon Z-A : Saison Y des combats classés !",
       "url": "https://www.pokebip.com/news/7685/legendes-pokemon-z-a-saison-y-des-combats-classes",
       "date": "2026-12-11",
+      "games": [
+        22
+      ]
+    },
+    {
+      "title": "Distributions d'Yveltal shiny sur Légendes Pokémon : Z-A et de meubles sur Pokémon Pokopia !",
+      "url": "https://www.pokebip.com/news/7637/distributions-dyveltal-shiny-sur-legendes-pokemon-z-a-et-de-meubles-sur-pokemon-pokopia",
+      "date": "2026-12-10",
       "games": [
         22
       ]
