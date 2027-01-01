@@ -1,8 +1,14 @@
 {
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "source": "https://www.pokebip.com/news.rss",
   "note": "Ces titres de Pokébip sont des annonces, pas des distributions réputées actives. Les dates de réception sont validées séparément.",
   "items": [
+    {
+      "title": "Pokémon Champions : Distribution d'un Pharamp pour 2027 !",
+      "url": "https://www.pokebip.com/news/7707/pokemon-champions-distribution-dun-pharamp-pour-2027",
+      "date": "2027-01-01",
+      "games": []
+    },
     {
       "title": "Pokémon GO : Vémini chromatique !",
       "url": "https://www.pokebip.com/news/7699/pokemon-go-vemini-chromatique",
